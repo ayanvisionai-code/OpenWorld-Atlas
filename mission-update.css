@@ -1,0 +1,18 @@
+.mission-article{max-width:1160px;padding-bottom:80px}
+.mission-hero{margin:24px 0;padding:44px 48px;border-radius:26px;background:linear-gradient(125deg,rgba(34,27,53,.98),rgba(30,35,48,.96)),url('/images/editorial/gta-6-side-missions.png') center/cover;border:1px solid rgba(255,255,255,.13)}
+.mission-hero h1{font-size:clamp(2.15rem,5vw,4.3rem);line-height:1.07;margin:10px 0 18px;letter-spacing:-.045em;color:#fff}
+.mission-hero .lead{max-width:770px;font-size:1.1rem;line-height:1.75;color:#e1dbe5}
+.mission-article .eyebrow{color:#8bddce;text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700}
+.mission-visual{margin:0 0 32px;overflow:hidden;border-radius:22px;background:#201c2b;border:1px solid rgba(255,255,255,.12)}
+.mission-visual img{width:100%;height:clamp(220px,37vw,430px);object-fit:cover;display:block}
+.mission-visual figcaption{padding:11px 18px;font-size:.78rem;color:#c3b8c8}
+.mission-intro{max-width:890px;margin:20px auto 34px;font-size:1.08rem;line-height:1.8;color:#e6dfe9}
+.mission-intro p{margin:0 0 18px}
+.mission-jump{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 46px}.mission-jump a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:10px 15px;color:#f2dfe5;text-decoration:none}
+.mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin:18px 0 54px}
+.mission-card,.mission-facts{padding:25px;border-radius:20px;background:#24202e;border:1px solid rgba(255,255,255,.12)}
+.mission-card h3{font-size:1.3rem;color:#ffacbe;margin:10px 0 20px}.mission-card ul{padding:0;list-style:none;margin:0}.mission-card li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.45}.mission-card li strong{font-weight:600}.mission-card a{color:#85dfd3;white-space:nowrap;font-size:.87rem}
+.mission-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:42px;align-items:start}.mission-layout article{font-size:1.06rem;line-height:1.8}.mission-layout article section{margin:28px 0}.mission-layout article h2{color:#ffc2ce;font-size:1.48rem;margin-bottom:8px}.mission-layout article p{margin:0 0 16px}
+.mission-facts{position:sticky;top:92px}.mission-facts h2{font-size:1.24rem}.mission-facts dt{color:#8bddce;font-size:.84rem;margin-top:15px}.mission-facts dd{margin:3px 0 15px}.mission-facts .btn{display:block;text-align:center;margin-top:12px}
+.mission-source,.mission-home{margin:36px 0;color:#cfc6d5;line-height:1.7}.mission-article a{overflow-wrap:anywhere}
+@media(max-width:760px){.mission-hero{padding:30px 22px}.mission-grid,.mission-layout{grid-template-columns:1fr}.mission-layout{gap:14px}.mission-facts{position:static}.mission-card{padding:20px}.mission-card li{align-items:flex-start;flex-direction:column;gap:5px}.mission-visual img{height:240px}}
