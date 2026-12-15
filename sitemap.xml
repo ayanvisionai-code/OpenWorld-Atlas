@@ -12,7 +12,6 @@
   <url><loc>https://www.openworldatlas.online/weapons</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.openworldatlas.online/map</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.openworldatlas.online/top-gta-6-locations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.openworldatlas.online/missions</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.openworldatlas.online/cheats</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.openworldatlas.online/guides</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.openworldatlas.online/news</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -41,4 +40,65 @@
   <url><loc>https://www.openworldatlas.online/gta-6-side-mission-steal-the-scooter</loc></url>
   <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-final-flush</loc></url>
   <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-last-mile-passing-the-torch</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-main-missions</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-attend-eddie-acostas-party</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-audacity-stunts</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-brets-target-decks</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-bring-out-the-chimp</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-brother-to-brother</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-buddy</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-bumper-to-bumper</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-catch-a-bigger-fish</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-catching-a-whale</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-check-in-with-kenton</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-climbing-the-cellerichain</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-collect-chemicals-for-kyle</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-collect-moses-gift</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-collect-the-tempesta</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-dale-mamba</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-deliver-packages</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-delivery-day</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-dodo-rise</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-dunks-robbery-tips</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-find-cars-for-wyman</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-help-kirk-find-mr-mangrove</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-hometown-heroes</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-mall-rats</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-mansion-thrax</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-maritime-dispute</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-missing-person</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-pay-the-cellerica-fee</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-peach</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-petes-deliveries-avery-allen-co</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-petes-deliveries-southpoint-airfield</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-puff-puff-pass</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-quit-your-job-sell-your-house</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-race-against-yago</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-randys-wish-list</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-read-the-label</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-retest-freddies-defenses</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-scarlet-sun</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-search-the-dive-sites</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-sisters-of-the-sea</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-spin-on-this</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-steal-the-coquette-d10</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-steal-the-gold-blammer</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-steal-vehicles-for-moses</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-tail-the-security-van</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-take-out-kitty-litter</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-thats-where-the-money-is</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-audacity</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-impaler</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-last-mile-backseat-pilot</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-the-unknown-stuntman</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-this-is-a-free-call-from</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-thrillbillies</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-trial-by-tire</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-twin-flames</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-twist-wrist-smash-grab</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-veteran-hunted</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-yasmanis-atm-jobs</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-yasmanis-bank-jobs</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-yasmanis-jewelry-jobs</loc></url>
+  <url><loc>https://www.openworldatlas.online/gta-6-side-mission-yasmanis-payday-loan-jobs</loc></url>
 </urlset>

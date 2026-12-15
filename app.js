@@ -417,7 +417,7 @@
       vehicle:  { title: "Vehicle", back: "/vehicles", data: DB.vehicles.vehicles, nameKey: "name" },
       weapon:   { title: "Weapon", back: "/weapons", data: DB.weapons.weapons, nameKey: "name" },
       location: { title: "Location", back: "/map", data: DB.locations.regions, nameKey: "name" },
-      mission:  { title: "Mission", back: "/missions", data: DB.missions.missions, nameKey: "name" },
+      mission:  { title: "Mission", back: "/gta-6-main-missions", data: DB.missions.missions, nameKey: "name" },
       guide:    { title: "Guide", back: "/guides", data: DB.guides.guides, nameKey: "name" },
       news:     { title: "News update", back: "/news", data: DB.news.news, nameKey: "name" }
     }[type];

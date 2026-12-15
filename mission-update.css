@@ -16,3 +16,24 @@
 .mission-facts{position:sticky;top:92px}.mission-facts h2{font-size:1.24rem}.mission-facts dt{color:#8bddce;font-size:.84rem;margin-top:15px}.mission-facts dd{margin:3px 0 15px}.mission-facts .btn{display:block;text-align:center;margin-top:12px}
 .mission-source,.mission-home{margin:36px 0;color:#cfc6d5;line-height:1.7}.mission-article a{overflow-wrap:anywhere}
 @media(max-width:760px){.mission-hero{padding:30px 22px}.mission-grid,.mission-layout{grid-template-columns:1fr}.mission-layout{gap:14px}.mission-facts{position:static}.mission-card{padding:20px}.mission-card li{align-items:flex-start;flex-direction:column;gap:5px}.mission-visual img{height:240px}}
+
+/* Persistent navigation between the two mission directories. */
+.mission-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:30px 0 44px}
+.mission-switch a,.mission-switch span{display:block;padding:17px 23px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(38,34,53,.92);color:#f4e8ed;font-weight:700;text-decoration:none;text-align:center}
+.mission-switch .is-active{border-color:#ffadbc;background:linear-gradient(100deg,#ff9cac,#ed8dbd);color:#24182d}
+.mission-switch a:hover,.mission-jump a:hover{border-color:#8bddce;background:#343047}
+.main-directory .mission-intro{margin:32px 0 30px}
+.main-directory .mission-hero{background:linear-gradient(125deg,rgba(34,27,53,.94),rgba(30,35,48,.89)),url('/images/editorial/gta-6-main-missions.png') center/cover}
+.main-directory .mission-intro h2{color:#ffc5d0;font-size:1.65rem;margin:0 0 12px}
+.main-chapter{margin:30px 0;border:1px solid rgba(255,255,255,.15);border-radius:21px;overflow:hidden;background:#211e2d}
+.main-chapter summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 27px;cursor:pointer;font-size:1.3rem;font-weight:700;color:#fff;list-style:none;background:linear-gradient(105deg,#34263e,#272636)}
+.main-chapter summary::-webkit-details-marker{display:none}
+.main-chapter summary span:last-child{color:#91dfd3;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.main-mission-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:0;padding:14px 24px 28px;list-style:none}
+.main-mission-card{display:flex;align-items:flex-start;gap:17px;padding:18px 8px;border-bottom:1px solid rgba(255,255,255,.1)}
+.main-mission-card strong{display:block;color:#f9e6ee;font-size:1.03rem;line-height:1.4}
+.main-mission-card small{display:block;color:#bcb4c7;font-size:.81rem;margin-top:6px;line-height:1.5}
+.main-mission-number{flex:0 0 35px;color:#8de2d3;font-size:.82rem;font-weight:700;padding-top:3px}
+@media(max-width:760px){.mission-switch{gap:8px}.mission-switch a,.mission-switch span{padding:15px 8px;font-size:.85rem}.main-mission-list{grid-template-columns:1fr;padding:10px 18px 22px}.main-chapter summary{padding:17px;font-size:1.1rem}.main-chapter summary span:last-child{font-size:.72rem}}
+.mission-home-discovery{margin:52px 0}.mission-home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:23px}.mission-home-card{position:relative;display:block;min-height:235px;overflow:hidden;border-radius:21px;border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;background:#211c31}.mission-home-card img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;opacity:.66;transition:transform .25s ease}.mission-home-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,18,34,.96),rgba(23,18,34,.08) 85%)}.mission-home-card span{position:absolute;bottom:0;z-index:1;padding:26px}.mission-home-card small,.mission-home-card strong,.mission-home-card em{display:block}.mission-home-card small{color:#9de3d6;font-weight:700;text-transform:uppercase;letter-spacing:.12em}.mission-home-card strong{font-size:1.6rem;margin:5px 0}.mission-home-card em{font-size:.92rem;font-style:normal;color:#f4dce4}.mission-home-card:hover img{transform:scale(1.045)}.mission-home-card:focus-visible{outline:3px solid #9de3d6;outline-offset:4px}@media(max-width:680px){.mission-home-grid{grid-template-columns:1fr}.mission-home-card{min-height:210px}}
+.mission-steps{counter-reset:none;padding:0;margin:16px 0 22px;list-style:none}.mission-steps li{display:flex;align-items:flex-start;gap:18px;padding:15px;border-bottom:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.025)}.mission-steps li strong{font-size:1rem;color:#f4e8ef}.mission-callout{padding:16px 19px;border-left:3px solid #ffb4c4;background:rgba(255,140,172,.11);border-radius:0 10px 10px 0}

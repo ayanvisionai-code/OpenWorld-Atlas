@@ -1,0 +1,595 @@
+{
+  "checked": "2026-12-15",
+  "records": [
+    {
+      "name": "GTA 6 Retest Freddie's Defenses Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+      "place": "Leonard County > North Leonard County",
+      "chapter": "Any Chapter",
+      "giver": "Freddie",
+      "requirement": "Enter Freddie's compound",
+      "reward": "$10,000, and this mission does count toward the'Image: Silver Trophy'Strangers & Freaks trophy / achievement.",
+      "description": "Freddie, the doomsday prepper, challenged you to return to his compound and overcome its latest defenses."
+    },
+    {
+      "name": "GTA 6 Bring Out the Chimp (Help Save the Chimps) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+      "place": "Vice City > Southside",
+      "chapter": "Any Chapter",
+      "giver": "Noah (Dodos Rising)",
+      "requirement": "Give your details to the protesters",
+      "reward": "None",
+      "description": "Noah from the Dodos Rising protest group wants to shut down the chimp sanctuary. Meet him by the river."
+    },
+    {
+      "name": "GTA 6 Sisters of the Sea (Help Free the Orca) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+      "place": "Vice City > Catalan Key",
+      "chapter": "Any Chapter",
+      "giver": "Rosebud (Dodos Rising)",
+      "requirement": "Give your details to the protesters",
+      "reward": "None",
+      "description": "Rosebud, from the Dodos Rising protest group, wants to free the orca from the Vice City Oceanarium. Meet her there."
+    },
+    {
+      "name": "GTA 6 Twin Flames (Shut Down the Fracking Site) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+      "place": "Mariana County > Watson Bay",
+      "chapter": "Any Chapter",
+      "giver": "Tyler (Dodos Rising)",
+      "requirement": "Complete \"Bring Out the Chimp\" & \"Sisters of the Sea\"",
+      "reward": "None",
+      "description": "Tyler, from the Dodos Rising protest group, wants to shut down the fracking site. Meet him in Watson Bay."
+    },
+    {
+      "name": "GTA 6 Dodo Rise (Meet with the Dodos Contact) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+      "place": "Kelly County > Emerald Springs",
+      "chapter": "Any Chapter",
+      "giver": "Yvonne (Dodos Rising)",
+      "requirement": "Complete \"Twin Flames\"",
+      "reward": "$5,000",
+      "description": "The Dodos need your help on their biggest mission yet. Meet a contact at the Emerald Springs."
+    },
+    {
+      "name": "GTA 6 Scarlet Sun (Return to Scarlet) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+      "place": "Lummox County > Grayson",
+      "chapter": "Any",
+      "giver": "Scarlet",
+      "requirement": "Meet Scarlet",
+      "reward": "None",
+      "description": "The spirit medium, Scarlet, suggested coming back for another aura reading."
+    },
+    {
+      "name": "GTA 6 Check in with Kenton Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/",
+      "place": "Mariana County > Key Lento",
+      "chapter": "Chapter 1",
+      "giver": "Kenton",
+      "requirement": "Complete 3 Kenton Sets (Dive Sites)",
+      "reward": "More Dive Sites marked",
+      "description": "Visit Kenton at his shop and catch up on his treasure hunting business."
+    },
+    {
+      "name": "GTA 6 Maritime Dispute (Stop by Kenton's Shop) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+      "place": "Mariana County > Key Lento",
+      "chapter": "Chapter 3",
+      "giver": "Kenton",
+      "requirement": "Complete at least 3 Dive Sites + Check in With Kenton",
+      "reward": "Image: :bronze:'This Was No Boat Accident trophy/achievement",
+      "description": "Kenton has more information on the medallions. Stop by his shop when possible."
+    },
+    {
+      "name": "GTA 6 Catch A Bigger Fish Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+      "place": "Mariana County > Gambit Bay",
+      "chapter": "",
+      "giver": "Cal",
+      "requirement": "Complete Chapter 1 \"Feng Shui\"",
+      "reward": "Focus increase, Image: :bronze: Baited My Tackle trophy/achievement",
+      "description": "Cal challenged you to catch a stoplight parrotfish larger than 2 lbs."
+    },
+    {
+      "name": "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+      "place": "Mariana County > Cottonmouth Lake",
+      "chapter": "2",
+      "giver": "Kirk",
+      "requirement": "Finished Kirk's second side quest'Search for Tree Effigies, then after a few days Kirk texts you which marks this quest. Must also have advanced story far enough that you can play as Lucia as the quest can only be played as her (Chapter 2 onward).",
+      "reward": "Unique Weapon Variant \"Mister Mangrove Laird 350\" (Tranquilizer Rifle) / $10,000 if you shoot Skunk Ape at the end'/ No extra reward if you don't shoot him",
+      "description": "Kirk wants help in his next search for Mr. Mangrove. Meet him near Cottonmouth Lake."
+    },
+    {
+      "name": "GTA 6 Collect Chemicals for Kyle Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+      "place": "Leonard County",
+      "chapter": "2",
+      "giver": "Kyle",
+      "requirement": "Finished Kyle's 1st side quest'Check Out McKittrick Farm'and wait until Kyle sends a phone message",
+      "reward": "$1000 & can eat mutated strawberries at Kyle's Farm",
+      "description": "Kyle said he needs some chemicals to make more spray for his crops. Head to the warehouse he mentioned."
+    },
+    {
+      "name": "GTA 6 Buddy? (Check on Kyle) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+      "place": "Kelly County > McKittrick Farm",
+      "chapter": "2",
+      "giver": "Kyle",
+      "requirement": "Finished Kyle's 2nd side quest'Collect Chemicals for Kyle, later'he will send you a phone message that marks this on the map.",
+      "reward": "$5000 if you help the police defeat Kyle / None if you let Kyle defeat the police. Either way it counts as a Stranger & Freaks questline toward'Image: Silver Trophy'Strangers & Freaks.",
+      "description": "Kyle sent a strange text. Head back to his farm and check in on him."
+    },
+    {
+      "name": "GTA 6 Check Out McKittrick Farm Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+      "place": "Read Kyle's flyer outside Starlet Motel in Kelly County",
+      "chapter": "2",
+      "giver": "Kyle via one of his flyers",
+      "requirement": "Find and read one of Kyle's flyers",
+      "reward": "$400",
+      "description": "A flyer mentioned a pilot job at McKittrick Farm. Stop by and look for Kyle."
+    },
+    {
+      "name": "GTA 6 Missing Person (Return to the Trophy Room) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/",
+      "place": "Kelly County > Port Gellhorn",
+      "chapter": "Chapter 2",
+      "giver": "Alvan West",
+      "requirement": "Complete \"Gellhorn's Missing Tourists\"",
+      "reward": "Jason/Lucia relationship increase'and this mission does count toward the'Image: Silver Trophy'Strangers & Freaks trophy / achievement.",
+      "description": "The tip line operator has info about the missing tourists. Meet him at the trophy room."
+    },
+    {
+      "name": "GTA 6 Steal Vehicles for Moses Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+      "place": "Dependent on vehicle",
+      "chapter": "",
+      "giver": "Moses",
+      "requirement": "Complete Chapter 2 \"Daily Driver\"",
+      "reward": "Dependent on Vehicle + Vehicle Condition Bonus",
+      "description": ""
+    },
+    {
+      "name": "GTA 6 Collect Moses' Gift Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/",
+      "place": "Kelly County > Port Gellhorn",
+      "chapter": "",
+      "giver": "Moses",
+      "requirement": "Finish Moses' prior side mission Steal Vehicles for Moses (deliver All Vehicles to Moses)",
+      "reward": "Moses' Sultan unique vehicle",
+      "description": "In return for providing him with vehicles, Moses has a reward for you at his auto shop."
+    },
+    {
+      "name": "GTA 6 Veteran Hunted (Meet Bret) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+      "place": "Lummox County",
+      "chapter": "2",
+      "giver": "Bret Vogel",
+      "requirement": "At some point after Chapter 2 \"Coffee Break\", while accumulating $15,000 for \"Prepare for Vice City\", Jason will get a text message from Bret Vogel that marks this on the map. You have to play as Jason to get the next.",
+      "reward": "$500 from Bret via BuckMe + Unique Weapon Variant \"Killtelligence SM-69\".",
+      "description": "Jason's old friend, Bret Vogel, wants a hand with his hunting business near Mount Kalaga."
+    },
+    {
+      "name": "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)",
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+      "place": "Dependent on Target Deck",
+      "chapter": "",
+      "giver": "Bret",
+      "requirement": "Complete Chapter 2 \"Veteran Hunted\"",
+      "reward": "Dependent on Target Deck and animal condition",
+      "description": ""
+    },
+    {
+      "name": "GTA 6 Thrillbillies (Check Out the Mud Club) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+      "place": "Kelly County > Thrillbilly Mud Club",
+      "chapter": "2",
+      "giver": "Billy via'Wyman",
+      "requirement": "Automatically marked on map after Chapter 2 Main Mission \"Coffee Break\"",
+      "reward": "Varying amount of money depending on your placement in the race (up to $2500 for 1st place)",
+      "description": "There's prize money to be won at Thrillbilly Mud Club if you're willing to get down and dirty."
+    },
+    {
+      "name": "GTA 6 Twist Wrist, Smash, Grab (Join Billy on a Job) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+      "place": "Kelly County > Port Gellhorn",
+      "chapter": "2",
+      "giver": "Billy",
+      "requirement": "Finished optional mission \"Thrillbillies (Check Out the Mud Club)\" and wait for'phone message from Billy",
+      "reward": "$2000",
+      "description": "Billy, the dirt racer you met at the mud club, is planning a job and needs one more rider to jon his crew."
+    },
+    {
+      "name": "GTA 6 Mall Rats Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+      "place": "Vice City > Ocean Beach",
+      "chapter": "3",
+      "giver": "Billy",
+      "requirement": "Finished Billy's optional mission \"Twist Wrist, Smash, Grab (Join Billy on a Job)\", then wait for him to reach out at some point during Chapter 3.",
+      "reward": "$12,000",
+      "description": "Billy has another job planned. Meet him behind the Malibu in Ocean Beach. Ideally heavily armed."
+    },
+    {
+      "name": "GTA 6 The Impaler (Steal the Impaler) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/",
+      "place": "Kelly County > Ambrosia",
+      "chapter": "3",
+      "giver": "Billy",
+      "requirement": "Finished Billy's 3rd side quest \"Mall Rats (Join Billy on a Job)\", then do other tasks and after a few in-game days Billy calls you and Wyman sends you a text message. Reply to Wyman's phone message, then this gets marked on the map.",
+      "reward": "None",
+      "description": "Wyman and Billy want you to steal a Police Impaler. It's impounded at the Ambrosia Police Department."
+    },
+    {
+      "name": "GTA 6 Hometown Heroes Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/",
+      "place": "Kelly County >'Thrillbilly Mud Club",
+      "chapter": "3",
+      "giver": "Billy",
+      "requirement": "Finished Billy's 4th side quest \"The Impaler (Steal the Impaler)\", then'wait a few in-game days until Billy sends a text message that marks this on the map.",
+      "reward": "$10,000 cash & Image: Bronze Trophy'The Lone Rider trophy/achievement (finished Billy's questline)",
+      "description": "Billy's Crew are waiting at the mud club. He's planned a big job and is ready to move."
+    },
+    {
+      "name": "GTA 6 Find Cars for Wyman Walkthrough - All Wyman Car Locations",
+      "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+      "place": "Dependent on Car",
+      "chapter": "Chapter 2",
+      "giver": "Wyman",
+      "requirement": "Complete Collect the Dominator Buggy",
+      "reward": "Rebuilt cars",
+      "description": "Look for cars and scan them with WAiNK."
+    },
+    {
+      "name": "GTA 6 Bumper to Bumper (Mentor Yago) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "3",
+      "giver": "Yago",
+      "requirement": "Finished Yago's 1st side mission \"Join a Street Race\" and wait until'this gets marked on the map (takes a few in-game days, long delay)",
+      "reward": "$500",
+      "description": "Yago, a street racer, wants you to mentor him. Visit his restaurant in Little Cuba to lend a hand."
+    },
+    {
+      "name": "GTA 6 Race Against Yago Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+      "place": "Vice City > Salton",
+      "chapter": "3",
+      "giver": "Yago",
+      "requirement": "Finished Yago's 2nd side mission'Bumper to Bumper (Mentor Yago), then wait and play other quests until Yago message you (takes few in-game days)",
+      "reward": "Varying amount depending on placement in race ($3800 for 1st place)",
+      "description": "Yago has invited you to join a race with him."
+    },
+    {
+      "name": "GTA 6 Brother To Brother (Back up Yago) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "3",
+      "giver": "Yago",
+      "requirement": "Finished Yago's'previous missions and wait until he sends another phone message",
+      "reward": "Yago's car and the mission counts toward'Image: Silver Trophy'Strangers & Freaks",
+      "description": "Join Yago at a meeting with a local drug dealer. He's waiting at the restaurant."
+    },
+    {
+      "name": "GTA 6 Climbing the Cellerichain Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+      "place": "Leonard County > Belville > Andy's house",
+      "chapter": "3",
+      "giver": "Andy",
+      "requirement": "At some point during Chapter 3 while playing as Lucia you will get a call from Andy, then she texts you her new home address which marks this on the map. Must play as Lucia to receive the text - after completing Lucia's main missions \"Mami Knows Best (Catch Up With Mia)\" & \"Car Service (Steal The Car for Raul)\"",
+      "reward": "Pure Manifestick + Cellerica Cap (given as welcome package by Andy)",
+      "description": "Andy needs help delivering product for something called Cellerica. Meet her at her new place."
+    },
+    {
+      "name": "GTA 6 Pay the Cellerica Fee Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/",
+      "place": "Anywhere via phone message from Andy",
+      "chapter": "3",
+      "giver": "Andy",
+      "requirement": "Finished'Climbing the Cellerichain (Part 1-3)'and wait for Andy to call you after a while (must play as Lucia).",
+      "reward": "None (costs -$5000 to pay the fee)",
+      "description": "Pay Andy the initiation fee to join Cellerica via BuckMe."
+    },
+    {
+      "name": "GTA 6 Peach! (Join the Cellerica Initiation) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/",
+      "place": "Leonard County > Belville",
+      "chapter": "3",
+      "giver": "Andy",
+      "requirement": "Finished'Pay the Cellerica Fee'and wait for Andy to text you (must play as Lucia to get the text).",
+      "reward": "None, but Lucia becomes a member of Cellerica",
+      "description": "Meet with Andy at the Cellerica campus ahead of your initation."
+    },
+    {
+      "name": "GTA 6 Read the Label (Retrieve the Cellerica Van) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/",
+      "place": "Vice City",
+      "chapter": "3",
+      "giver": "Andy / Cecilia",
+      "requirement": "Finished'Peach! (Join the Cellerica Initiation)'and wait for Cecilia to reach out (takes a while, must play as Lucia)",
+      "reward": "$1800 from Cecilia via BuckMe",
+      "description": "Cellerica's leader, Cecilia, wants a stolen van recovered and dropped at their warehouse."
+    },
+    {
+      "name": "GTA 6 Puff Puff Pass (Meet at the Warehouse) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/",
+      "place": "Leonard County > Cecilia's Mansion",
+      "chapter": "3",
+      "giver": "Andy / Cecilia",
+      "requirement": "Finished'Read the Label (Retrieve the Cellerica Van)'and wait for Cecilia to reach out (must play as Lucia).",
+      "reward": "$10,000,'Image: Bronze Trophy'Road to Rehabilitation'trophy/achievement",
+      "description": "Cellerica's leader, Cecilia, needs help cleaning up a problem. Meet her at the Paper Boys warehouse."
+    },
+    {
+      "name": "GTA 6 Yasmani's Jewelry Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+      "place": "Vice City/Ocean Beach Banks",
+      "chapter": "Chapter 3",
+      "giver": "Yasmani",
+      "requirement": "Complete Chapter 3 \"Boobie Time\"",
+      "reward": "Snap Gun (unlock doors without triggering alarms) + Yasmani pickup from Garage drop-offs + $20,000 from objective items + extra dependent on how much you steal from each location",
+      "description": "Yasmani is after items that are stored in safes at these banks."
+    },
+    {
+      "name": "GTA 6 Yasmani's ATM Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "Chapter 3",
+      "giver": "Yasmani",
+      "requirement": "Complete Yasmani's Jewelry Jobs & Credit Check",
+      "reward": "Around $30,000 - $40,000 robbing all three ATMs",
+      "description": "Rip out the ATM at this location using a winched vehicle and grab the marked bills inside."
+    },
+    {
+      "name": "GTA 6 Yasmani's Payday Loan Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "Chapter 3",
+      "giver": "Yasmani",
+      "requirement": "Complete Yasmani's Jewelry Jobs & Credit Check'+ Pay Yasmani $1,000 for a robbery tip",
+      "reward": "Dependent on location and how much you steal, typically around $12,000 from each safe",
+      "description": "The safe is holding a high amount of marked bills."
+    },
+    {
+      "name": "GTA 6 Yasmani Steal the Gold Blammer Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "Chapter 3",
+      "giver": "Yasmani",
+      "requirement": "Complete Yasmani's Payday Loan Jobs at least once",
+      "reward": "$15,000",
+      "description": "Yasmani wants a necklace stolen. It's in a store in Rockridge, but he's not sure which one."
+    },
+    {
+      "name": "GTA 6 Yasmani's Bank Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "Chapter 4",
+      "giver": "Yasmani",
+      "requirement": "Reach Chapter 4 + Pay Yasmani for a robbery tip",
+      "reward": "Dependent on location and how much you steal, typically around $20,000 from each safe",
+      "description": "Small bank with marked bills on site. A viable robbery target now that you have a dye pack jammer."
+    },
+    {
+      "name": "GTA 6 That's Where The Money Is. (Wait at the Cafe) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+      "place": "Vice Beach > Ocean Beach",
+      "chapter": "4",
+      "giver": "Yasmani",
+      "requirement": "Complete Chapter 4 \"VCIA Takedown\"",
+      "reward": "Yasmani sells Security Van tips + around $80,000 (if you grabbed all Marked Bills) + Image: :bronze:'A Classic Blitz Play trophy/achievement (if you hadn't earned it previously)",
+      "description": "Yasmani gave an opportunity to hit a bank vault. Wait for the security van at Cafe Orquidea and tail it to the bank."
+    },
+    {
+      "name": "GTA 6 Yasmani Tail the Security Van Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/",
+      "place": "Vice City > Little Cuba",
+      "chapter": "Chapter 4",
+      "giver": "Yasmani",
+      "requirement": "Complete Chapter 4'That's Where the Money Is.'+ Pay Yasmani $10,000 for a robbery tip",
+      "reward": "Dependent on location and how much you steal, typically around $100,000 from Marked Bills in the bank vault",
+      "description": "Yasmani shared a tip about a security van worth hitting. Follow it to a bank, tail the guard, and hit the vault."
+    },
+    {
+      "name": "GTA 6 Randy's Wish List Car Locations Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+      "place": "Vice City > Balsero",
+      "chapter": "Chapter 3",
+      "giver": "Randy",
+      "requirement": "Complete Chapter 3 \"Clonin' Keys, Makin' Gs\"",
+      "reward": "Dependent on vehicle + condition bonus",
+      "description": ""
+    },
+    {
+      "name": "GTA 6 Steal the Coquette D10 Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/",
+      "place": "Vice Beach > Waxman Island",
+      "chapter": "Chapter 3",
+      "giver": "Randy",
+      "requirement": "Deliver cars to Randy",
+      "reward": "$8,500 + vehicle condition bonus",
+      "description": "Randy wants the Invertero Coquette D10 stolen from the Venezuelans operating on Waxman Island."
+    },
+    {
+      "name": "GTA 6 Dale Mamba (Steal the Declasse Mamba GT) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+      "place": "Vice Beach > Leaf Links",
+      "chapter": "Chapter 4",
+      "giver": "Randy",
+      "requirement": "Deliver around 5 vehicles for'Randy's Wish List.",
+      "reward": "$12,110 + vehicle condition bonus + Advanced Tracker cars can now be registered and sold (Randy calls you shortly after this mission to unlock this)",
+      "description": "Go to Leaf Links and call Randy. He'll share more info about the Mamba GT he's after."
+    },
+    {
+      "name": "GTA 6 Mansion Thrax (Steal the Truffade Thrax) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+      "place": "Vice Beach > Dalton Island",
+      "chapter": "Chapter 4",
+      "giver": "Randy",
+      "requirement": "Complete \"Randy's Wish List\" (deliver all other cars to Randy)",
+      "reward": "$31,510",
+      "description": "Call Randy from the Dalton Island Club and he'll share more info about the Truffade Thrax he's after."
+    },
+    {
+      "name": "GTA 6 Delivery Day (Meet Randy) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+      "place": "Vice City > Balsero",
+      "chapter": "Chapter 4",
+      "giver": "Randy",
+      "requirement": "Complete Randy's Wish List > Dale Mamba > Mansion Thrax",
+      "reward": "$25,000 + Image: :bronze: Supply & Demand trophy / achievement",
+      "description": "Randy is ready to ship the stolen cars for export, and wants a hand at the showroom."
+    },
+    {
+      "name": "GTA 6 Collect the Tempesta Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/",
+      "place": "Vice City > Balsero",
+      "chapter": "Chapter 4",
+      "giver": "Randy",
+      "requirement": "Complete Randy's 4th side mission'Delivery Day",
+      "reward": "Raul's Tempesta + Domestic Timbers Garage",
+      "description": "For completing the export list, Randy has gifted you the Pegassi Tempesta you once stole for Raul."
+    },
+    {
+      "name": "GTA 6 All Kitty Litter Lab Locations",
+      "url": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+      "place": "",
+      "chapter": "",
+      "giver": "",
+      "requirement": "",
+      "reward": "$2,000",
+      "description": ""
+    },
+    {
+      "name": "GTA 6 Spin On This (Shut Down the Labs) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
+      "place": "Lummox County > Grayson",
+      "chapter": "",
+      "giver": "Tyrone",
+      "requirement": "Destroy enough Kitty Litter Labs",
+      "reward": "$10,000, Image: :bronze: Spin On This! trophy/achievement",
+      "description": "Tyrone wants the main synthetics operation shut down for good."
+    },
+    {
+      "name": "GTA 6 Dunk's Robbery Tips Locations",
+      "url": "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/",
+      "place": "Port Gellhorn",
+      "chapter": "Chapter 3",
+      "giver": "Dunk",
+      "requirement": "At some point late into Chapter 3 you will get a text message from Dunk that marks the robbery tips on the map",
+      "reward": "Money if you sell the robbed narcotics",
+      "description": "Bring Dunk the narcotics from the dealer spots."
+    },
+    {
+      "name": "GTA 6 The Unknown Stuntman Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+      "place": "Vice Beach > Ocean Beach",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "None",
+      "reward": "None, but completing this entire questline counts toward'the'Image: Silver Trophy'Strangers & Freaks trophy / achievement",
+      "description": "There's a stuntman hosting a promotional event in Ocean Beach. You read about this on the bulletin board in the apartment."
+    },
+    {
+      "name": "GTA 6 Trial by Tire (Meet the AudaCity Engineer) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
+      "place": "Vice City > La Perle",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "Complete \"The Unknown Stuntman\"",
+      "reward": "None",
+      "description": "The AudaCity crypto group wants to test you before bringing you on board. Meet them in La Perle."
+    },
+    {
+      "name": "GTA 6 Quit Your Job, Sell Your House (Help Papa Audacity) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
+      "place": "Vice City > Peacock Bay",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "Complete \"Trial by Tire\"",
+      "reward": "AudaCity Sandking truck (to sell or keep)",
+      "description": "Papa Audacity needs two pairs of hands for his next stunt. He's at Peacock Bay Condominiums."
+    },
+    {
+      "name": "GTA 6 AudaCity Stunts Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+      "place": "Vice City/Ocean Beach",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "Complete \"Quit Your Job, Sell Your House\"",
+      "reward": "None",
+      "description": "Build hype for AudaCity by performing a stunt jump with one of their vehicles."
+    },
+    {
+      "name": "GTA 6 Catching a Whale (Help Papa Audacity) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
+      "place": "Leonard County > Waning Sands",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "Complete \"AudaCity Stunts\"",
+      "reward": "None",
+      "description": "Papa Audacity is planning something big. Meet him at Sundown Airfield."
+    },
+    {
+      "name": "GTA 6 The Audacity (Attend the Launch Party) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/",
+      "place": "Vice City > Tequesta",
+      "chapter": "Chapter 3",
+      "giver": "Papa Audacity",
+      "requirement": "Complete \"Catching a Whale\"",
+      "reward": "around $25,000 if you sell your DacityCoin before the end of the mission, and this mission does count toward the'Image: Silver Trophy'Strangers & Freaks trophy / achievement.",
+      "description": "Papa Audacity is holding his launch party at Neo Paloma Apartments. Head over and check it out."
+    },
+    {
+      "name": "GTA 6 Attend Eddie Acosta's Party Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+      "place": "Vice City > Ocean Beach > Y Hotel",
+      "chapter": "4",
+      "giver": "Eddie Acosta",
+      "requirement": "During Chapter 4 main mission \"Pool Day\".",
+      "reward": "None if you refuse to pay Eddie or -$50,000 loss if you choose to pay him",
+      "description": "Eddie Acosta, the crypto enthusiast you met at a bar, said to come to a party. It's at Heathcliff Heights."
+    },
+    {
+      "name": "GTA 6 The Last Mile: Passing the Torch (Recover Pete's Plane) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+      "place": "Leonard County > Sundown Private Airfield",
+      "chapter": "4",
+      "giver": "Pilot Pete",
+      "requirement": "Starts via phone call from Pilot Pete early in Chapter 4, shortly after main mission \"Pool Day\".",
+      "reward": "$12,000",
+      "description": "Head to Sundown Private Airfield to collect Pilot Pete's plane and make his drops for him."
+    },
+    {
+      "name": "GTA 6 The Last Mile: Backseat Pilot (Deliver Packages) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/",
+      "place": "Kelly County > Wild Hog Airfield",
+      "chapter": "4",
+      "giver": "Pilot Pete",
+      "requirement": "Finished Pete's previous mission'The Last Mile: Passing the Torch (Recover Pete's Plane)'and wait until he reaches out with this next mission.",
+      "reward": "$20,000 if delivering all packages in the time limit",
+      "description": "Pilot Pete wants you to make some drops from Wild Hog Airfield"
+    },
+    {
+      "name": "GTA 6 Pete's Deliveries (Southpoint Airfield, Avery Allen & Co.) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+      "place": "Mariana County (Southport Airfield) & Kelly County (Avery Allen & Co.)",
+      "chapter": "4",
+      "giver": "Pilot Pete",
+      "requirement": "Finished Pete's previous mission'The Last Mile: Backseat Pilot (Deliver Packages)'and wait until he reaches out with the next two missions. Both get marked at the same time.",
+      "reward": "$20,000 per delivery mission'if delivering all packages in the time limit, and the questline counts toward the'Image: Silver Trophy'Strangers & Freaks trophy/achievement",
+      "description": "Make some drops for Pilot Pete"
+    },
+    {
+      "name": "GTA 6 This is a Free Call From. (Pick up Shayna) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+      "place": "Vice-Dale County > Hamlet",
+      "chapter": "Chapter 4",
+      "giver": "Shayna",
+      "requirement": "Complete Chapter 4 \"Lawyer Up\"",
+      "reward": "Dependent on outcome: up to around $6,500 in items that can be fenced if you kill the gang members and steal all items in the house",
+      "description": "Lucia's friend from prison is being released and needs a ride."
+    }
+  ]
+}

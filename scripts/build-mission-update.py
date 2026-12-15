@@ -36,7 +36,7 @@ ROSTER = {
   'Tyrone': 'Take Out Kitty Litter|Spin On This', 'Dunk': 'Dunk’s Robbery Tips',
   'Papa Audacity': 'The Unknown Stuntman|Trial by Tire|Quit Your Job, Sell Your House|AudaCity Stunts|Catching a Whale|The Audacity'},
  'Chapter 4': {'Eddie Acosta': 'Attend Eddie Acosta’s Party',
-  'Pilot Pete': 'The Last Mile: Passing the Torch|The Last Mile: Backseat Pilot|Pete’s Deliveries|Deliver Packages',
+  'Pilot Pete': 'The Last Mile: Passing the Torch|The Last Mile: Backseat Pilot|Pete\'s Deliveries: Southpoint Airfield|Pete\'s Deliveries: Avery Allen & Co.|Deliver Packages',
   'Shayna': 'This is a Free Call From…'}
 }
 
@@ -107,11 +107,13 @@ def slug(name):
 
 template = (ROOT/'cheats.html').read_text(encoding='utf-8')
 mast = re.search(r'<nav class="mast".*?</nav>',template,re.S).group()
+mast = mast.replace('<a href="/missions">Missions</a>', '<a href="/missions">Main missions</a><a href="/gta-6-side-missions" aria-current="page">Side missions</a>')
+mast = mast.replace('<a href="/news">News</a><a href="/setup">Setup planner</a>', '<a href="/missions">Main missions</a><a href="/gta-6-side-missions">Side missions</a><a href="/news">News</a><a href="/setup">Setup planner</a>')
 footer = re.search(r'<footer>.*?</footer>',template,re.S).group()
 style = '<link rel="stylesheet" href="/styles.css?v=7"><link rel="stylesheet" href="/atlas.css?v=2"><link rel="stylesheet" href="/mission-update.css?v=1"><script defer src="/js/masthead.js"></script>'
 art_root = ROOT/'images/editorial'
 # Existing original concept art, reused and correctly named for this editorial guide.
-shutil.copyfile(art_root/'mission-waterfront.png', art_root/'gta-6-side-missions.png')
+shutil.copyfile(art_root/'coastal-road-dusk.png', art_root/'gta-6-side-missions.png')
 
 def esc(x): return html.escape(x,quote=True)
 def head(title,desc,path,image,kind='Article'):
@@ -179,7 +181,8 @@ for chapter,groups in ROSTER.items():
 hub_title='GTA 6 Side Missions'; hub_desc='Explore the GTA 6 side missions by chapter and quest giver, with practical starting requirements, outcomes and sourced walkthroughs for reviewed missions.'
 hub=f'''<body><a class="skip" href="#main">Skip to content</a>{mast}<main class="wrap mission-article" id="main"><nav class="crumbs"><a href="/">Home</a> › <a href="/missions">Missions</a> › Side missions</nav>
 <header class="mission-hero"><p class="eyebrow">OpenWorld Atlas · Missions</p><h1>{hub_title}</h1><p class="lead">{hub_desc}</p></header>
-<figure class="mission-visual"><img src="{image}" alt="Original conceptual tropical waterfront illustration for the GTA 6 side mission guide" width="1448" height="1086"><figcaption>Editorial concept illustration, not an official game screenshot or a literal mission map.</figcaption></figure>
+<figure class="mission-visual"><img src="{image}" alt="Original editorial concept art of a palm-lined coastal road at dusk" width="1672" height="941"><figcaption>Editorial concept illustration, not an official game screenshot or a literal mission map.</figcaption></figure>
+<nav class="mission-switch" aria-label="Mission directories"><a href="/missions">Explore main missions →</a><span class="is-active" aria-current="page">Side missions</span></nav>
 <div class="mission-intro"><p>GTA 6 side missions are easiest to track by who gives them to you. Some begin with a flyer, poster or call; others appear only after you advance a chapter. This roster brings those threads together and points you to a mission guide when we have checked its starting condition, route and outcome.</p><p>Start with a quest giver, then look at the listed chapter. The in-game map distinguishes story missions from optional objectives; a side task may have a different marker. Some strands pause until the contact texts or calls you again. Do other activities while you wait instead of assuming the mission has disappeared.</p><p><strong>Watch for missable errands:</strong> Shirley’s Chapter 1 requests and certain later optional jobs can expire. The cited independent walkthrough notes which strands count toward the Strangers &amp; Freaks achievement. This is a curated roster of named questlines and tasks, rather than a claim that every repeatable activity is a separate story mission. Where a local guide is still in review, the card links to the published source roster; we do not fill gaps with invented map pins or rewards.</p></div>
 <nav class="mission-jump" aria-label="Jump to chapter">{''.join(f'<a href="#{slug(c)}">{esc(c)}</a>' for c in ROSTER)}</nav>
 {''.join(sections)}<p class="mission-source">Roster checked against <a href="{INDEX_SOURCE}" rel="noopener noreferrer" target="_blank">PowerPyx’s Strangers &amp; Freaks mission list</a> on 15 December 2026. Rockstar’s <a href="https://www.rockstargames.com/VI">official GTA VI page</a> confirms the game and platforms. We separately review each detailed walkthrough.</p>
