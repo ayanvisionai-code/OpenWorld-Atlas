@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "id": "official-gta-vi-score-justice-december-11-2026",
+      "title": "Rockstar releases the GTA VI Original Score by Justice",
+      "date": "Dec 11, 2026",
+      "summary": "Rockstar says the Grand Theft Auto VI original score by Justice is available to stream and download. The announcement describes a 51-track album, with CD and vinyl editions.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+      ],
+      "url": "/gta-6-original-score-by-justice"
+    },
+    {
       "id": "launch-weekend-estimate-44-9m-copies-4b-gross",
       "title": "Launch-weekend estimate: 44.9M copies, ~$4B gross",
       "date": "Nov 24, 2026",
@@ -52,10 +63,10 @@
     },
     {
       "id": "cheat-inputs-still-being-discovered-15-of-61-known",
-      "title": "Cheat inputs still being discovered (15 of 61 known)",
-      "date": "Ongoing",
-      "summary": "PowerPyx's list is the primary source; we update our database as inputs are verified. No unlimited-money cheat exists.",
-      "verification": "UNCONFIRMED",
+      "title": "Cheat input directory: 34 of 61 entries published",
+      "date": "Dec 15, 2026",
+      "summary": "Our source review lists 34 published button sequences. We withhold other inputs where the source has apparent typos or conflicting sequences; this is an editorial database update, not a newly announced Rockstar feature.",
+      "verification": "SUPPORTED",
       "sources": [
         "https://www.powerpyx.com/gta-6-all-cheats/"
       ]

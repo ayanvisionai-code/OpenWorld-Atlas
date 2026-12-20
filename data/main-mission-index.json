@@ -1,0 +1,483 @@
+{
+  "source": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+  "reviewed": "2026-12-15",
+  "note": "Ordered story walkthrough entries, excluding optional missions and separately categorized side missions. Includes short mandatory story steps.",
+  "missions": [
+    {
+      "chapter": "Prologue",
+      "name": "Prologue"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Gone Fishing"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Gear Up (Pick Up Another Gun)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Lab Fees (Collect Brian’s Rent)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Just a Scratch (Fix Your Car)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Unwanted Attention (Go See Cal)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Pipework (Collect Mandy’s Rent)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Hey Arnold! (Meet Brian)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Island Dreams (Work for Kenton)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Feng Shui (Meet Cal)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Coming Home (Lucia’s Release)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Clean Up After Donnie (Donnie’s Drop)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Buck Me (Set Up Bank Account)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Down to Earth (Meet Brian)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Deposit Cash Into BuckMe"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Save for the Future"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Day Release (Meet Mattia & Kat)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Clear Skies (Join Donnie On A Job)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Building a Life"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Swamped (Meet Brian)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Don Gone (Head to Donnie’s Trailer)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Donnie’s Lost Drugs"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Recalibration (Talk to Lucia)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Tourist Trap (Take Up Mattia’s Offer)"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Home Sweet Home"
+    },
+    {
+      "chapter": "Chapter 1",
+      "name": "Discharge Time"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "What’s in the Bag?"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Take Care of Jason (Play Nurse)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Overnight Charges (See Linda, The Manager)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Just Moved In"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Girl’s Trip (Find Painkillers)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Moses (Take A Vehicle to Moses)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "New Look"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "How Do I Look?"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Painkiller Supplier"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Ambulance Chaser (Move the Ambulance)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Behind on Payments"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Slam Dunk (Find Painkillers)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Daily Driver (Steal the Crawler for Moses)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Breakfast Run (Check on Jason)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Coffee Break"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Prepare for Vice City"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Afternoon Delight (Rob Vicki’s Boss)"
+    },
+    {
+      "chapter": "Chapter 2",
+      "name": "Checking Out (Move to Vice City)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Welcome to Vice City"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Dealer’s Choice (Go See Dre’Quan)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Dubious Provenance (Visit the Antique Store)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Mami Knows Best (Catch Up With Mia)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Here, Kitty Kitty (Speak with Tyrone)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Send Money to Lorena"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Encrypted Hard Drive"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Boobie Time (Talk to Boobie)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Meet the Heders (Meet Brian & Lori)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Car Service (Steal The Car for Raul)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Send More Money to Lorena"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Top Billing (Watch the Real Dimez)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "First Impressions (Meeting with Raul)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Crosstown Traffic (Meet Raul)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Credit Check (Meet Raul’s Crew)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Clonin’ Keys, Makin’ GS (Steal the Zorrusso for Randy)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Ride Or Die (Meet Dre’Quan)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Raul’s Next Job"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Sinfrontera National Bank (Scope Out the Bank)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Security Expert"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Caught Slipping"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Heist Planning"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Company Property (Meet Brian)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Safe Word (Steal the Practice Safe)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] The Missing Link (Meet Andrea)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Cooties (Shoot the Music Video)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] Hidden Charges (Meet at the Planning Room / Prepping the Explosives)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "Bricked Up (Return to the Apartment)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "South Leonida Real Estate (Meet Mia)"
+    },
+    {
+      "chapter": "Chapter 3",
+      "name": "[The Cartel Heist] The Cartel Heist (Start the Heist / Wait for Raul to get in Touch)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Ocean Beach"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Another Life"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Pool Day"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Company Cars (Speak to the Concierge)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Lawyer Up (Meet Abe Gonzalez)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Heavy Lifting (Bring Raul the Hard Drive)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Party Hard (Work Personal Security)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Pay Abe’s Fee"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Photo/Shoot (Shoot a Promo)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Making Gainz (Meet Raul / Raul’s Plan)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Blood Sweat and Gear (Work Out)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Too Much Baggage (Scope Out the Airport)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Watch It (Meet Dre’Quan)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Amateur Hour (Workout)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Call Nate"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Cash Injections (Hang Out With Nate)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Dirty Work (Deal with Raina)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Nate Will Be in Touch (Help Kordell’s Crew)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Adventures in Babysitting (Work Security for Andrés)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Rafa’s Kidnapping"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Fresh Evidence (Meet Dre’Quan)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Child’s Play (Rescue Rafa from Kidnappers)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Power Play (Help Kordell’s Crew)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Close Surveillance (Spy on the Bodybuilders)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Delivery Method (Help Andrea)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Team Building (Meet Kordell)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Fully Catered (Steal a Catering Truck)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] Heist Plans in Place"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Headliners (Help With The Launch Party)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "[VCIA Takedown] VCIA Takedown (Start the Airport Heist)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Tie Up Loose Ends"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Call Valentina Back"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Sunset (Stop by the Front Desk)"
+    },
+    {
+      "chapter": "Chapter 4",
+      "name": "Starting From Zero"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Bird in the Hand"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Taking Liberties"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Doggie Bag (Meet Vinny)"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "VC Baby (Talk to Mattia)"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Operation Savage Glory"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Honest Abe (Negotiate a Deal with Abe)"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Unfinished Business"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Pay Abe’s Fee"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Protective Custody (Meet with Abe)"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "The End of the Road"
+    },
+    {
+      "chapter": "Chapter 5",
+      "name": "Endings"
+    }
+  ]
+}

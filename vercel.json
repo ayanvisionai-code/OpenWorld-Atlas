@@ -3,6 +3,8 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "redirects": [
+    { "source": "/missions", "destination": "/gta-6-main-missions", "permanent": true },
+    { "source": "/missions.html", "destination": "/gta-6-main-missions", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/index", "destination": "/", "permanent": true },
     { "source": "/blog/index.html", "destination": "/blog", "permanent": true },

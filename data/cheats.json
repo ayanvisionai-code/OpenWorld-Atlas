@@ -1,19 +1,20 @@
 {
   "meta": {
-    "updated": "2026-11-25",
+    "updated": "2026-12-15",
     "primarySource": "PowerPyx — https://www.powerpyx.com/gta-6-all-cheats/",
     "corroboratedBy": [
       "Insider Gaming",
       "Vice",
       "Polygon"
-    ]
+    ],
+    "verificationNote": "Published third-party inputs checked 15 December 2026. Conflicting/typoed source sequences remain withheld; verify unlock conditions in game. No claim is made of a new official cheat update this week."
   },
   "howTo": [
-    "Finish the main story — cheats do nothing on an unfinished save, and the Cheats menu (Progress Menu → Cheats) only appears after the credits.",
+    "Finish the story, then check the Progress menu for the Cheats list. Each effect also has its own unlock requirement.",
     "Press Up on the D-pad to open the in-game phone.",
-    "Hold L1 (PS5) / LB (Xbox) and press R1 (RB).",
-    "Enter the cheat's D-pad arrow sequence while still holding. Arrows are identical on both consoles.",
-    "Warning: any cheat disables saving and trophies/achievements for the rest of that play session."
+    "Hold L1 on PlayStation 5 or LB on Xbox, press R1 or RB, then enter the listed D-pad sequence in order.",
+    "Check the entry’s unlock condition if a sequence does not work. Some published inputs are still being checked.",
+    "Using a cheat disables saving and trophies or achievements for that play session; keep a clean save first."
   ],
   "cheats": [
     {
@@ -53,8 +54,19 @@
       "category": "player",
       "effect": "Instantly makes you and your partner drunk.",
       "unlock": "Spend $2,500 on alcohol",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "UP",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "drunk",
         "alcohol",
@@ -143,8 +155,18 @@
       "category": "player",
       "effect": "You are immune to fall damage.",
       "unlock": "Survive a freefall from 40 feet 20 times",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "DOWN",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "DOWN"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "fall",
         "damage",
@@ -161,8 +183,18 @@
       "category": "player",
       "effect": "Adds a parachute to your loadout.",
       "unlock": "Complete 50 skydives or base jumps from 300 feet or higher",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "parachute",
         "skydive",
@@ -208,8 +240,17 @@
       "category": "player",
       "effect": "Fully repairs your current vehicle.",
       "unlock": "1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "DOWN"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "repair",
         "fix",
@@ -226,8 +267,17 @@
       "category": "player",
       "effect": "Nitrous and fuel never run out on vehicles.",
       "unlock": "Complete 50 stunt jumps",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "nitrous",
         "boost",
@@ -329,8 +379,18 @@
       "category": "combat",
       "effect": "Adds all explosive weapons to your loadout with full ammo.",
       "unlock": "Throw 100 grenades",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "explosive",
         "grenades",
@@ -347,8 +407,19 @@
       "category": "combat",
       "effect": "All ammo is incendiary.",
       "unlock": "Burn 100 enemies with fire damage",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "DOWN"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "fire",
         "incendiary",
@@ -365,8 +436,18 @@
       "category": "combat",
       "effect": "All bottles explode when damaged.",
       "unlock": "Throw 100 molotovs",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "LEFT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "bottles",
         "molotov",
@@ -383,8 +464,19 @@
       "category": "combat",
       "effect": "Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells.",
       "unlock": "Hit 100 enemies with explosive damage",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "shotgun",
         "shortstraw",
@@ -401,8 +493,18 @@
       "category": "combat",
       "effect": "Adds a Hauners H-AT weapon to your loadout.",
       "unlock": "Blow up 100 vehicles",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "UP"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "h-at",
         "heavy weapon",
@@ -503,8 +605,17 @@
       "category": "vehicle",
       "effect": "Spawns an Interstate Ambulance.",
       "unlock": "Discover the Interstate Ambulance in the Progress menu",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "ambulance",
         "emergency"
@@ -520,8 +631,17 @@
       "category": "vehicle",
       "effect": "Spawns an Airboat 09.",
       "unlock": "Complete 5 survival challenges",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "airboat",
         "boat",
@@ -538,8 +658,17 @@
       "category": "vehicle",
       "effect": "Spawns a Bravado Banshee.",
       "unlock": "Complete all combat challenges",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "LEFT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "banshee",
         "sports car"
@@ -555,8 +684,17 @@
       "category": "vehicle",
       "effect": "Spawns a Tuff BMX.",
       "unlock": "Complete 5 fitness challenges",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "bmx",
         "bike",
@@ -599,8 +737,17 @@
       "category": "vehicle",
       "effect": "Spawns a Nagasaki Carbon RS.",
       "unlock": "Complete all exploration challenges",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "carbon rs",
         "motorcycle",
@@ -635,8 +782,17 @@
       "category": "vehicle",
       "effect": "Spawns a Progen Emerus.",
       "unlock": "Complete all vehicle challenges",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "emerus",
         "supercar",
@@ -653,8 +809,17 @@
       "category": "vehicle",
       "effect": "Spawns an Inflatable Flamingo.",
       "unlock": "Destroy 50 cocaine flamingos",
-      "input": null,
-      "inputStatus": "NOT AVAILABLE",
+      "input": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "DOWN"
+      ],
+      "inputStatus": "PUBLISHED INPUT",
       "keywords": [
         "flamingo",
         "inflatable",
