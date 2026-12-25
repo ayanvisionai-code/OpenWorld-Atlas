@@ -30,7 +30,7 @@
       date: f.date || r.published_at || "",
       imageUrl: f.imageUrl || r.featured_image_url || "",
       imageAlt: f.imageAlt || r.image_alt || "",
-      verification: f.verification || r.verification || "UNKNOWN",
+      verification: recordStatus(r.type, f.verification || r.verification),
       verifiedAt: r.verified_at || "",
       reviewedAt: r.reviewed_at || "",
       correctionNote: r.correction_note || "",
@@ -53,6 +53,18 @@
 
   // The archive contains records previously published with their cited sources.
   // Current approved records take precedence over an archived edition.
+  // Legacy CONFIRMED did not distinguish first-hand checks from cited reporting.
+  function recordStatus(type, status) {
+    if (status === "ARCHIVED_REPORT" && type !== "news") return "REPORTED";
+    if (status === "SUPPORTED" || status === "CONFIRMED") return "REPORTED";
+    return status || "UNKNOWN";
+  }
+  function archiveStatus(key, status) {
+    if (["UNCONFIRMED", "SPECULATION", "CORRECTED_OUTDATED", "UNKNOWN"].includes(status)) return status;
+    if (["OFFICIALLY_CONFIRMED", "INDEPENDENTLY_VERIFIED"].includes(status)) return status;
+    if (key === "news") return "ARCHIVED_REPORT";
+    return ["CONFIRMED", "SUPPORTED", "REPORTED", "ARCHIVED_REPORT"].includes(status) ? "REPORTED" : "UNCONFIRMED";
+  }
   async function loadArchive(key) {
     const response = await fetch("/data/" + key + ".json");
     if (!response.ok) throw new Error("Could not load " + key);
@@ -83,7 +95,7 @@
           continue;
         }
         list.push({ ...record, archivedAt: collection.meta?.updated || record.date, name: record.name || record.title, archived: true,
-          verification: /UNCONFIRMED|SPECULATION/.test(record.verification) ? record.verification : "ARCHIVED_REPORT" });
+          verification: archiveStatus(key, record.verification) });
       }
       if (key === "cheats" && Array.isArray(collection.howTo)) DB.cheats.howTo = collection.howTo;
       if (key === "missions") DB.missions.chapters = collection.chapters;
@@ -113,7 +125,8 @@
         type: r.type,
         title: r.title,
         desc: r.description || "",
-        badge: r.verification,
+        badge: r.type === "character" ? null : recordStatus(r.type, r.fields?.verification || r.verification),
+        cat: r.type === "character" ? characterRole(r.fields || {}) : r.type,
         url: "/detail?type=" + r.type + "&id=" + r.slug
       },
       s: 50
@@ -122,9 +135,9 @@
 
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const badge = st => {
-    if (st === "OFFICIALLY_CONFIRMED") return '<span class="badge confirmed">● Confirmed by official sources</span>';
-    if (st === "INDEPENDENTLY_VERIFIED") return '<span class="badge confirmed">● Independently verified</span>';
-    if (st === "ARCHIVED_REPORT") return '<span class="badge archive-label" title="Previously published in the Atlas">From the archive</span>';
+    if (st === "OFFICIALLY_CONFIRMED") return '<span class="badge confirmed">● Officially confirmed</span>';
+    if (st === "INDEPENDENTLY_VERIFIED") return '<span class="badge confirmed">● Verified</span>';
+    if (st === "ARCHIVED_REPORT") return '<span class="badge archive-label" title="Previously published in the Atlas">Archived</span>';
     if (st === "REPORTED") return '<span class="badge unconfirmed">● Reported</span>';
     if (st === "UNCONFIRMED") return '<span class="badge unconfirmed">● Unconfirmed</span>';
     if (st === "SPECULATION") return '<span class="badge speculation">● Speculation</span>';
@@ -170,7 +183,7 @@
     // characters
     DB.characters.characters.forEach(c => push({
       type: "Character", id: c.id, title: c.name, url: "/detail?type=character&id=" + c.id,
-      desc: c.summary || (c.details || "").slice(0, 130), badge: c.verification, cat: c.type || "Character", weight: 1.1,
+      desc: c.summary || c.role || c.details || "", badge: null, cat: characterRole(c), weight: 1.1,
       keywords: (c.keywords || []).join(" ") + " " + (c.voice || ""), text: (c.details || "").toLowerCase()
     }));
     // vehicles
@@ -194,7 +207,7 @@
     // missions
     DB.missions.missions.forEach(m => push({
       type: "Mission", id: m.id, title: m.name, url: "/detail?type=mission&id=" + m.id,
-      desc: (m.summary || "").slice(0, 140), badge: m.verification, cat: "Chapter " + m.chapter, weight: 1,
+      desc: m.summary || "", badge: m.verification, cat: "Chapter " + m.chapter, weight: 1,
       keywords: (m.keywords || []).join(" "), text: (m.summary + " " + JSON.stringify(m.objectives || [])).toLowerCase()
     }));
     // guides
@@ -345,8 +358,8 @@
     }));
     function row(x) {
       return `<div class="sr-item" data-url="${esc(x.r.url)}" role="button" tabindex="0">
-        <div><div class="t">${mark(x.r.title, query)}</div><div class="d">${mark((x.r.desc || "").slice(0, 110), query)}</div></div>
-        <div class="meta">${esc(x.r.type)}${x.r.badge ? "<br>" + badge(x.r.badge) : ""}</div></div>`;
+        <div><div class="t">${mark(x.r.title, query)}</div><div class="d">${mark(previewText(x.r.desc, 110), query)}</div></div>
+        <div class="meta">${esc(searchLabel(x.r))}${x.r.badge ? "<br>" + badge(x.r.badge) : ""}</div></div>`;
     }
   }
   function initSearchUI() {
@@ -365,7 +378,7 @@
         const row = JSON.parse(p);
         if (row && row.type === type && row.slug === id) {
           const f = row.fields || {};
-          return Object.assign({}, f, { id: f.id || row.slug, name: f.name || row.title, verification: row.verification || "SUPPORTED", sources: f.sources || [] });
+          return Object.assign({}, f, { id: f.id || row.slug, name: f.name || row.title, verification: recordStatus(type, f.verification || row.verification), sources: f.sources || [] });
         }
       }
       // 2) saved draft from the database (requires an authenticated admin session — RLS enforces)
@@ -455,7 +468,6 @@
         <div>Voice / Mo-cap</div><div>${na(it.voice)}</div>
         <div>First seen</div><div>${na(it.firstMission)}</div>
         <div>Relationships</div><div>${it.relations ? it.relations.map(r => esc(r)).join(" · ") : '<span class="na">Not confirmed yet</span>'}</div>
-        <div>Verification</div><div>${badge(it.verification)}</div>
       </div>` + (it.faq ? `<div class="callout good"><b>Common question:</b> ${esc(it.faq)}${it.faqSource ? ` <span class="small">(<a href="${esc(it.faqSource)}" target="_blank" rel="noopener">source</a>)</span>` : ""}</div>` : "");
     } else if (type === "vehicle") {
       body = `<div class="kv">
@@ -467,7 +479,6 @@
         <div>Traction</div><div>${na(it.traction)}</div>
         <div>Price</div><div>${na(it.price)}</div>
         <div>How to get</div><div>${esc(it.acquisition || "Not confirmed yet")}</div>
-        <div>Verification</div><div>${badge(it.verification)}</div>
       </div><p class="small">Specifications shown as “Not confirmed yet” have no verified public source — we don't fill gaps with guesses.</p>`;
     } else if (type === "weapon") {
       body = `<div class="kv">
@@ -478,14 +489,12 @@
         <div>Magazine</div><div>${na(it.magazine)}</div>
         <div>How to get</div><div>${esc(it.acquisition || "Not confirmed yet")}</div>
         <div>Customization</div><div>${na(it.customization)}</div>
-        <div>Verification</div><div>${badge(it.verification)}</div>
       </div>`;
     } else if (type === "location") {
       body = `<div class="kv">
         <div>Category</div><div>${esc(it.category)}</div>
         <div>Map square</div><div>${na(it.mapSquare)}</div>
         <div>Notable places</div><div>${it.places && it.places.length ? it.places.map(esc).join(" · ") : '<span class="na">Not confirmed yet</span>'}</div>
-        <div>Verification</div><div>${badge(it.verification)}</div>
       </div>
 `;
     } else if (type === "mission") {
@@ -493,17 +502,14 @@
         <div>Chapter</div><div>${esc(it.chapter)} — ${esc((DB.missions.chapters.find(c => c.n === it.chapter) || {}).name || "")}</div>
         <div>Type</div><div>${esc(it.type)}</div>
         <div>Objectives</div><div>${it.objectives ? it.objectives.map(esc).join(" · ") : '<span class="na">Not confirmed yet</span>'}</div>
-        <div>Verification</div><div>${badge(it.verification)}</div>
       </div>` + (it.choices ? `<h3>The choice</h3><div class="table-wrap"><table><tr><th>Prompt</th><th>Outcome</th></tr>${it.choices.map(c => `<tr><td><b>${esc(c.prompt)}</b></td><td>${esc(c.outcome)}</td></tr>`).join("")}</table></div>` : "") + (it.rewards ? `<div class="callout good"><b>Rewards:</b> ${esc(it.rewards)}</div>` : "");
-    } else {
-      body = `<div class="kv"><div>Verification</div><div>${badge(it.verification)}</div></div>`;
     }
     const spoiler = it.spoiler || it.details && /SPOILER/.test(it.details || "");
     root.innerHTML = `
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="${cfg.back}">${cfg.title}s</a> › <span aria-current="page">${esc(it.name)}</span></nav>
       <div class="page-head"><span class="updated">${cfg.title} · ${badge(it.verification)}${it.verifiedAt ? " · Reviewed " + esc(it.verifiedAt) : ""}</span><h1>${esc(it.name)}</h1></div>
       ${spoiler ? '<div class="spoiler">⚠️ <b>Story spoilers below.</b> <button class="spoiler-btn" id="spoiler-toggle">Reveal</button></div><div id="spoiler-zone" class="spoiler hidden-content">' : '<div id="spoiler-zone">'}
-      ${it.archived ? '<p class="archive-note">This entry preserves the original report and its citations. Details may have changed since publication.</p>' : ""}
+      ${it.verification === "ARCHIVED_REPORT" ? '<p class="archive-note">This entry preserves the original report and its citations. Details may have changed since publication.</p>' : ""}
       ${(it.summary || it.description || it.officialText) ? `<p class="lead">${esc(it.summary || it.description || it.officialText)}</p>` : ""}
       ${type === "cheat" ? body : ""}
       ${it.details ? `<p>${esc(it.details)}</p>` : ""}
@@ -553,7 +559,7 @@
       </div>
       <div class="callout warn"><b>Research notice:</b> Read each numbered button from left to right. Check each entry's source and platform notes before relying on it.</div>
       <div class="table-wrap"><table><thead><tr><th>Cheat</th><th>Claim</th><th>Button order</th><th>Verification</th><th></th></tr></thead><tbody id="cbody"></tbody></table></div>
-      <p class="small">Archived inputs are reproduced from the earlier directory. “Reported” does not mean tested by OpenWorld Atlas. See the <a href="/editorial-standards">Editorial Standards</a>.</p>`;
+      <p class="small">“Reported” means a source lists the input. OpenWorld Atlas has not independently tested it. See the <a href="/editorial-standards">Editorial Standards</a>.</p>`;
     const apply = () => {
       let rows = DB.cheats.cheats.filter(c =>
         (state.cat === "all" || c.category === state.cat) &&
@@ -572,11 +578,26 @@
     const how = document.getElementById("cheat-howto");
     if (how && !how.children.length && DB.cheats.howTo.length) how.innerHTML = `<ol class="steps">${DB.cheats.howTo.map(h => `<li>${esc(h)}</li>`).join("")}</ol>`;
   }
+  function previewText(text, limit) {
+    if (!text || text.length <= limit) return text || "";
+    const cut = text.slice(0, limit);
+    return (cut.replace(/\s+\S*$/, "") || cut) + "…";
+  }
+  function searchLabel(record) {
+    return record.type.toLowerCase() === "character" ? record.cat || "Character" : record.type;
+  }
+  function characterRole(it) {
+    const role = it.type || it.category || "Character";
+    return /^supporting$/i.test(role) ? "Supporting character" : role;
+  }
   function entityCard(type, it, url) {
+    const character = type === "Character";
+    const description = it.summary || it.effect || it.description || it.officialText || (character && it.role) || "";
+    const preview = character ? description : previewText(description, 130);
     return `<a class="card entity-card record-tile" href="${url}">
-      <small class="record-kind">${esc(it.category || it.type || type)}</small>
-      ${badge(it.verification)}
-      <div class="t">${esc(it.name || it.title)}</div><div class="d">${esc((it.summary || it.effect || it.description || it.officialText || "").slice(0, 130))}</div>
+      <small class="record-kind">${esc(character ? characterRole(it) : it.category || it.type || type)}</small>
+      ${character ? "" : badge(it.verification)}
+      <div class="t">${esc(it.name || it.title)}</div><div class="d">${esc(preview)}</div>
       <div class="more" style="margin-top:10px;color:var(--accent)">${type} details →</div></a>`;
   }
   function renderEntityGrid(containerSel, items, type, urlFn) {
@@ -680,5 +701,5 @@
     });
     if (document.getElementById("home-chars")) READY.then(() => renderEntityGrid("#home-chars", DB.characters.characters.slice(0, 3), "Character", c => "/detail?type=character&id=" + c.id));
   });
-  window.GTA = { DB, READY, openSearch, score, esc, badge, na, serverSearch, submitContact, notifyByEmail, SB_ON, sb };
+  window.GTA = { DB, READY, openSearch, score, esc, badge, searchLabel, previewText, na, serverSearch, submitContact, notifyByEmail, SB_ON, sb };
 })();

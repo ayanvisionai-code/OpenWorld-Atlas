@@ -3,9 +3,9 @@ GTA.READY.then(() => {
     const q0 = new URLSearchParams(location.search).get("q");
     if (q0) inp.value = q0;
     const card = ({ r }) => `<a class="card entity-card record-tile" href="${GTA.esc(r.url)}">
-      <small class="record-kind">${GTA.esc(r.type)}</small>
-      ${r.badge === "ARCHIVED_REPORT" ? GTA.badge(r.badge) : ""}
-      <div class="t">${GTA.esc(r.title)}</div><div class="d">${GTA.esc((r.desc || "").slice(0, 140))}</div></a>`;
+      <small class="record-kind">${GTA.esc(GTA.searchLabel(r))}</small>
+      ${r.badge ? GTA.badge(r.badge) : ""}
+      <div class="t">${GTA.esc(r.title)}</div><div class="d">${GTA.esc(GTA.previewText(r.desc, 140))}</div></a>`;
     const render = res => {
       count.textContent = inp.value.trim() ? res.length + " results" : "";
       if (!inp.value.trim()) { out.innerHTML = '<div class="empty"><div class="big">🔍</div>Type above, or press <code>/</code> anywhere on the site.</div>'; return; }
