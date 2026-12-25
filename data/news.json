@@ -1,75 +1,119 @@
 {
-    "news":  [
-                 {
-                     "id":  "official-gta-vi-score-justice-december-11-2026",
-                     "title":  "Rockstar releases the GTA VI Original Score by Justice",
-                     "date":  "Dec 11, 2026",
-                     "summary":  "Rockstar says the Grand Theft Auto VI original score by Justice is available to stream and download. The announcement describes a 51-track album, with CD and vinyl editions.",
-                     "verification":  "CONFIRMED",
-                     "sources":  [
-                                     "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
-                                 ],
-                     "url":  "/gta-6-original-score-by-justice"
-                 },
-                 {
-                     "id":  "launch-weekend-estimate-44-9m-copies-4b-gross",
-                     "title":  "Launch-weekend estimate: 44.9M copies, ~$4B gross",
-                     "date":  "Nov 24, 2026",
-                     "summary":  "Alinea Analytics estimates GTA 6 sold 44.9 million copies with ~$4 billion gross by the end of launch weekend — twice Taylor Swift\u0027s entire Eras Tour take.",
-                     "verification":  "SUPPORTED",
-                     "sources":  [
-                                     "https://www.polygon.com/gta-6-grand-theft-auto-first-weekend-sales/"
-                                 ]
-                 },
-                 {
-                     "id":  "official-3-79b-day-one-retail-sales-32-5m-units-pre-release",
-                     "title":  "Official: $3.79B day-one retail sales, 32.5M units pre-release",
-                     "date":  "Nov 20, 2026",
-                     "summary":  "Take-Two\u0027s press release confirms the biggest entertainment launch in history across any medium.",
-                     "verification":  "CONFIRMED",
-                     "sources":  [
-                                     "https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/grand-theft-auto-vi-shatters-entertainment-box-office-records/"
-                                 ]
-                 },
-                 {
-                     "id":  "metacritic-99-highest-rated-game-of-all-time",
-                     "title":  "Metacritic 99 — highest-rated game of all time",
-                     "date":  "Nov 18, 2026",
-                     "summary":  "99 on both PS5 and Xbox Series X from 150+ critic reviews, above Ocarina of Time; OpenCritic 98; user score ~5.7.",
-                     "verification":  "CONFIRMED",
-                     "sources":  [
-                                     "https://www.metacritic.com/game/grand-theft-auto-vi/"
-                                 ]
-                 },
-                 {
-                     "id":  "gta-6-out-now-on-ps5-xbox-series-x-s",
-                     "title":  "GTA 6 out now on PS5 \u0026 Xbox Series X|S",
-                     "date":  "Nov 19, 2026",
-                     "summary":  "Released at midnight local time. No PC version announced; Xbox One via cloud only. Pre-load ran from Nov 12.",
-                     "verification":  "CONFIRMED",
-                     "sources":  [
-                                     "https://www.rockstargames.com/VI/out-now"
-                                 ]
-                 },
-                 {
-                     "id":  "full-credits-published-cast-revealed",
-                     "title":  "Full credits published — cast revealed",
-                     "date":  "Nov 19, 2026",
-                     "summary":  "Dylan Rourke as Jason, Manni L. Perez as Lucia, Lexie Shoaibi as Mandy; Michael Hollick credited as \u0027The Hitman\u0027.",
-                     "verification":  "CONFIRMED",
-                     "sources":  [
-                                     "https://www.polygon.com/gta-6-cast-list-actors-cameos-grand-theft-auto/"
-                                 ]
-                 },
-                 {
-                     "id":  "cheat-inputs-still-being-discovered-15-of-61-known",
-                     "title":  "Cheat input directory: 34 of 61 entries published",
-                     "date":  "Dec 15, 2026",
-                     "summary":  "Our source review lists 34 published button sequences. We withhold other inputs where the source has apparent typos or conflicting sequences; this is an editorial database update, not a newly announced Rockstar feature.",
-                     "verification":  "SUPPORTED",
-                     "sources":  [
-                                     "https://www.powerpyx.com/gta-6-all-cheats/"
-                                 ]
-                 }
-             ]
+  "news": [
+    {
+      "id": "gta-6-ending-rob-nelson-interview",
+      "title": "Why GTA 6 returns to the world before the finale",
+      "date": "Dec 22, 2026",
+      "summary": "Rockstar North’s Rob Nelson told VGC how replaying GTA 4 shaped the point where players return to free roam after the credits.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+      ],
+      "url": "/gta-6-ending-rob-nelson-interview"
+    },
+    {
+      "id": "gta-6-playstation-blog-awards",
+      "title": "GTA 6 wins Best PS5 Game in the 2026 PlayStation Blog vote",
+      "date": "Dec 18, 2026",
+      "summary": "PlayStation Blog readers picked GTA 6 for Best PS5 Game. Lucia Caminos and Jason Duval took the top two places for Best New Character.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+      ],
+      "url": "/gta-6-playstation-blog-awards"
+    },
+    {
+      "id": "cheat-inputs-still-being-discovered-15-of-61-known",
+      "title": "Cheat input directory: 34 of 61 entries published",
+      "date": "Dec 15, 2026",
+      "summary": "Our source review lists 34 published button sequences. We withhold other inputs where the source has apparent typos or conflicting sequences; this is an editorial database update, not a newly announced Rockstar feature.",
+      "verification": "SUPPORTED",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-cheats/"
+      ]
+    },
+    {
+      "id": "official-gta-vi-score-justice-december-11-2026",
+      "title": "Rockstar releases the GTA VI Original Score by Justice",
+      "date": "Dec 11, 2026",
+      "summary": "Rockstar says the Grand Theft Auto VI original score by Justice is available to stream and download. The announcement describes a 51-track album, with CD and vinyl editions.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+      ],
+      "url": "/gta-6-original-score-by-justice"
+    },
+    {
+      "id": "gta-6-game-awards-2026",
+      "title": "GTA 6 wins Game of the Year at The Game Awards 2026",
+      "date": "Dec 10, 2026",
+      "summary": "The Game Awards named Grand Theft Auto VI its 2026 Game of the Year. Rockstar Games is credited on the official winners page.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://thegameawards.com/winners/game-of-the-year"
+      ],
+      "url": "/gta-6-game-awards-2026"
+    },
+    {
+      "id": "gta-6-december-update",
+      "title": "GTA 6 December 8 patch fixes Power Play and The Cartel Heist",
+      "date": "Dec 8, 2026",
+      "summary": "Rockstar’s December 8 notes for PS5 and Xbox Series X|S cover three mission blockers, autosave improvements and a fix for getting stuck in Joey’s Mod Shop.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+      ],
+      "url": "/gta-6-december-update"
+    },
+    {
+      "id": "launch-weekend-estimate-44-9m-copies-4b-gross",
+      "title": "Launch-weekend estimate: 44.9M copies, ~$4B gross",
+      "date": "Nov 24, 2026",
+      "summary": "Alinea Analytics estimates GTA 6 sold 44.9 million copies with ~$4 billion gross by the end of launch weekend — twice Taylor Swift's entire Eras Tour take.",
+      "verification": "SUPPORTED",
+      "sources": [
+        "https://www.polygon.com/gta-6-grand-theft-auto-first-weekend-sales/"
+      ]
+    },
+    {
+      "id": "official-3-79b-day-one-retail-sales-32-5m-units-pre-release",
+      "title": "Official: $3.79B day-one retail sales, 32.5M units pre-release",
+      "date": "Nov 20, 2026",
+      "summary": "Take-Two's press release confirms the biggest entertainment launch in history across any medium.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/grand-theft-auto-vi-shatters-entertainment-box-office-records/"
+      ]
+    },
+    {
+      "id": "gta-6-out-now-on-ps5-xbox-series-x-s",
+      "title": "GTA 6 out now on PS5 & Xbox Series X|S",
+      "date": "Nov 19, 2026",
+      "summary": "Released at midnight local time. No PC version announced; Xbox One via cloud only. Pre-load ran from Nov 12.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.rockstargames.com/VI/out-now"
+      ]
+    },
+    {
+      "id": "full-credits-published-cast-revealed",
+      "title": "Full credits published — cast revealed",
+      "date": "Nov 19, 2026",
+      "summary": "Dylan Rourke as Jason, Manni L. Perez as Lucia, Lexie Shoaibi as Mandy; Michael Hollick credited as 'The Hitman'.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.polygon.com/gta-6-cast-list-actors-cameos-grand-theft-auto/"
+      ]
+    },
+    {
+      "id": "metacritic-99-highest-rated-game-of-all-time",
+      "title": "Metacritic 99 — highest-rated game of all time",
+      "date": "Nov 18, 2026",
+      "summary": "99 on both PS5 and Xbox Series X from 150+ critic reviews, above Ocarina of Time; OpenCritic 98; user score ~5.7.",
+      "verification": "CONFIRMED",
+      "sources": [
+        "https://www.metacritic.com/game/grand-theft-auto-vi/"
+      ]
+    }
+  ]
 }

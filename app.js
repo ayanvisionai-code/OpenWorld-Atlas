@@ -77,9 +77,15 @@
       const known = new Set(list.map(item => item.id));
       for (const record of records) {
         if (known.has(record.id)) continue;
+        if (key === "news" && /^\/gta-6-[a-z0-9-]+$/.test(record.url) && record.verification === "CONFIRMED") {
+          list.push({ ...record, name: record.title,
+            verification: record.url === "/gta-6-ending-rob-nelson-interview" ? "REPORTED" : "OFFICIALLY_CONFIRMED" });
+          continue;
+        }
         list.push({ ...record, archivedAt: collection.meta?.updated || record.date, name: record.name || record.title, archived: true,
           verification: /UNCONFIRMED|SPECULATION/.test(record.verification) ? record.verification : "ARCHIVED_REPORT" });
       }
+      if (key === "cheats" && Array.isArray(collection.howTo)) DB.cheats.howTo = collection.howTo;
       if (key === "missions") DB.missions.chapters = collection.chapters;
     }
     dataLoadState = archives.some(a => a.status === "fulfilled") || (SB_ON && current.status === "fulfilled") ? "ready" : "error";
@@ -197,13 +203,13 @@
       cat: g.category, weight: 1, keywords: (g.keywords || []).join(" "), text: (g.summary || "").toLowerCase()
     }));
     DB.news.news.forEach(n => push({
-      type: "News", id: n.id, title: n.title || n.name, url: "/detail?type=news&id=" + n.id,
+      type: "News", id: n.id, title: n.title || n.name, url: /^\/gta-6-[a-z0-9-]+$/.test(n.url) ? n.url : "/detail?type=news&id=" + n.id,
       desc: n.summary || n.description || "", badge: n.verification, cat: "News", weight: 1,
       keywords: (n.keywords || []).join(" "), text: (n.summary || n.description || "").toLowerCase()
     }));
     // sites (static pages)
     push({type:"Page", id:"setup", title:"Gaming & streaming setup planner", url:"/setup", desc:"Compare PS5, Xbox and PC equipment budgets.", cat:"Site", weight:1, keywords:"streaming console microphone headset GPU budget price monitor", text:"gaming streaming setup planner budget equipment cost ps5 xbox pc"});
-    [["/","Home","Independent GTA VI information and editorial research"],["/faq","FAQ","Official information and research status"],["/pc","Platforms & PC availability","Official platform information and unresolved PC questions"],["/disclaimer","Disclaimer & Credit Policy","Independence, assets, corrections and rights concerns"]].forEach(p => push({
+    [["/gta-6-towns-ranked","GTA 6 towns ranked","Compare Vice City, Port Gellhorn and Ambrosia"],["/top-gta-6-locations","Best GTA 6 locations","Top spots to visit in Leonida"],["/gta-6-leonida-map-regions","GTA 6 map regions","Explore six regions of Leonida"],["/","Home","Independent GTA VI information and editorial research"],["/faq","FAQ","Official information and research status"],["/pc","Platforms & PC availability","Official platform information and unresolved PC questions"],["/disclaimer","Disclaimer & Credit Policy","Independence, assets, corrections and rights concerns"]].forEach(p => push({
       type: "Page", id: p[0], title: p[1], url: p[0], desc: p[2], badge: null, cat: "Site", weight: .8, keywords: "", text: p[2].toLowerCase()
     }));
   }
@@ -564,7 +570,7 @@
     apply();
     // how-to block
     const how = document.getElementById("cheat-howto");
-    if (how) how.innerHTML = `<ol class="steps">${DB.cheats.howTo.map(h => `<li>${esc(h)}</li>`).join("")}</ol>`;
+    if (how && !how.children.length && DB.cheats.howTo.length) how.innerHTML = `<ol class="steps">${DB.cheats.howTo.map(h => `<li>${esc(h)}</li>`).join("")}</ol>`;
   }
   function entityCard(type, it, url) {
     return `<a class="card entity-card record-tile" href="${url}">
@@ -580,14 +586,18 @@
   function renderNews() {
     const root = document.getElementById("news-root"); if (!root) return;
     const dbNews = DB.news && DB.news.news;
-    const items = dbNews && dbNews.length ? dbNews.map(n => ({
+    const articleLinks = new Set(Array.from(root.querySelectorAll("article a[href]"), link => link.getAttribute("href")));
+    const items = dbNews && dbNews.length ? dbNews.filter(n => !articleLinks.has(n.url)).map(n => ({
       d: n.date || "", t: n.title || n.name, s: n.verification || "SUPPORTED", x: n.summary || n.effect || "", u: n.url || ("/detail?type=news&id=" + n.id)
     })) : [];
-    if (dataLoadState === "error" || dataLoadState === "unconfigured") { root.innerHTML = unavailableState(); return; }
+    if (dataLoadState === "error" || dataLoadState === "unconfigured") { if (!root.querySelector("article")) root.innerHTML = unavailableState(); return; }
+    if (!items.length && root.querySelector("article")) return;
     if (!items.length) { root.innerHTML = emptyState("No published news updates are available yet. Check back after editorial review."); return; }
+    const reports = Array.from(root.querySelectorAll("article"));
     root.innerHTML = items.map(i => `<div class="card">${badge(i.s)}
       <div class="t" style="font-weight:700;margin:6px 0">${esc(i.t)}</div><div class="small">${esc(i.d)} — ${esc(i.x)}</div>
       <div class="srcline"><a href="${esc(i.u)}">Read update →</a></div></div>`).join("");
+    root.prepend(...reports);
   }
   function contentRequestForm() {
     const f = document.getElementById("request-form"); if (!f) return;
