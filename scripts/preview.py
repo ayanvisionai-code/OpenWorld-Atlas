@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {"/" + p.relative_to(ROOT).with_suffix("").as_posix(): p
-         for directory in (ROOT, ROOT / "blog") for p in directory.glob("*.html")}
+         for directory in (ROOT, ROOT / "blog", ROOT / "garage") for p in directory.glob("*.html")}
 PAGES["/"] = PAGES.pop("/index")
 PAGES["/blog"] = PAGES.pop("/blog/index")
 def asset_path(route):
@@ -18,7 +18,7 @@ def asset_path(route):
     path = ROOT.joinpath(*parts)
     if not path.resolve().is_relative_to(ROOT):
         return None
-    if route not in {"/app.js", "/styles.css", "/atlas.css", "/robots.txt", "/sitemap.xml", "/llms.txt"}:
+    if route not in {"/garage.css", "/mission-update.css", "/app.js", "/styles.css", "/atlas.css", "/robots.txt", "/sitemap.xml", "/llms.txt"}:
         if path.suffix not in allowed.get(parts[0], set()):
             return None
     return path if path.is_file() else None

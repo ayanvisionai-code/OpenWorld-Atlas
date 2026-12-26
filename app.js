@@ -88,6 +88,9 @@
       const list = DB[key][DB_LIST_KEY[key]];
       const known = new Set(list.map(item => item.id));
       for (const record of records) {
+        if (key === "vehicles" && /^[a-z0-9-]+$/.test(record.id)) {
+          record.profile = "/garage/" + record.id;
+        }
         if (known.has(record.id)) continue;
         if (key === "news" && /^\/gta-6-[a-z0-9-]+$/.test(record.url) && record.verification === "CONFIRMED") {
           list.push({ ...record, name: record.title,
@@ -170,6 +173,9 @@
   /* ---------------- Search index ---------------- */
   const SYN = { gta:"gta", vi:"gta", money:"cash dollars rich", car:"vehicle auto", cheat:"cheats codes", map:"leonida world", pc:"computer steam windows", online:"multiplayer", trans:"gender lucia rumor", jason:"protagonist", lucia:"protagonist", jet:"plane aircraft lazer", gun:"weapon", weapon:"gun", tank:"military vehicle", helicopter:"chopper aircraft", ending:"finale final mission", length:"hours long beat", price:"cost dollars", review:"metacritic score rating", sales:"copies revenue record" };
   let INDEX = [];
+  function vehicleUrl(v) {
+    return v.archived && v.profile ? v.profile : "/detail?type=vehicle&id=" + encodeURIComponent(v.id);
+  }
   function buildIndex() {
     INDEX = [];
     const push = o => INDEX.push(o);
@@ -188,7 +194,7 @@
     }));
     // vehicles
     DB.vehicles.vehicles.forEach(v => push({
-      type: "Vehicle", id: v.id, title: v.name, url: "/detail?type=vehicle&id=" + v.id,
+      type: "Vehicle", id: v.id, title: v.name, url: vehicleUrl(v),
       desc: v.description || "", badge: v.verification, cat: v.category, weight: 1,
       keywords: (v.keywords || []).join(" ") + " " + (v.manufacturer || ""), text: (v.description + " " + (v.acquisition || "")).toLowerCase()
     }));
@@ -243,6 +249,10 @@
     };
     for (const r of INDEX) {
       const t = r.title.toLowerCase(); const kw = (r.keywords || "").toLowerCase(); const d = (r.desc || "").toLowerCase();
+      // Prefer a model lookup over its similarly named spawn cheat.
+      if (r.type === "Vehicle" && (t === q || t.endsWith(" " + q))) {
+        add(r, t === q ? 115 : 99, "vehicle model");
+      }
       if (q.length > 8) { // phrase bonus: full multi-word queries that match keywords/description verbatim
         if (t.includes(q)) add(r, 95);
         else if (kw.includes(q)) add(r, 90);
@@ -447,6 +457,12 @@
       // Admin draft preview: authenticated session can read draft rows (RLS-enforced)
       it = await previewDraft(type, id);
       if (!it) { root.innerHTML = emptyState("Draft not found — sign in to the admin dashboard first."); return; }
+    }
+    if (type === "vehicle" && it?.archived && it.profile && !new URLSearchParams(location.search).has("preview")) {
+      const target = new URL(it.profile, location.origin);
+      for (const [k,v] of new URLSearchParams(location.search)) if (!["type","id"].includes(k)) target.searchParams.append(k,v);
+      location.replace(target.href + location.hash);
+      return;
     }
     if (!it) { root.innerHTML = emptyState("Record not found — it may have been renamed. <a href='" + cfg.back + "'>Browse all " + cfg.title.toLowerCase() + "s</a>."); return; }
     document.title = it.name + " — " + cfg.title + " | OpenWorld Atlas";
@@ -682,7 +698,7 @@
     if (document.getElementById("cheat-root")) READY.then(renderCheatDirectory);
     if (document.getElementById("news-root")) READY.then(renderNews);
     if (document.getElementById("chars-root")) READY.then(() => renderEntityGrid("#chars-root", DB.characters.characters, "Character", c => "/detail?type=character&id=" + c.id));
-    if (document.getElementById("vehicles-root")) READY.then(() => renderEntityGrid("#vehicles-root", DB.vehicles.vehicles, "Vehicle", v => "/detail?type=vehicle&id=" + v.id));
+    if (document.getElementById("vehicles-root")) READY.then(() => renderEntityGrid("#vehicles-root", DB.vehicles.vehicles, "Vehicle", vehicleUrl));
     if (document.getElementById("weapons-root")) READY.then(() => renderEntityGrid("#weapons-root", DB.weapons.weapons, "Weapon", w => "/detail?type=weapon&id=" + w.id));
     if (document.getElementById("locations-root")) READY.then(() => renderEntityGrid("#locations-root", DB.locations.regions, "Location", l => "/detail?type=location&id=" + l.id));
     if (document.getElementById("missions-root")) READY.then(() => renderEntityGrid("#missions-root", DB.missions.missions, "Mission", m => "/detail?type=mission&id=" + m.id));
@@ -701,5 +717,5 @@
     });
     if (document.getElementById("home-chars")) READY.then(() => renderEntityGrid("#home-chars", DB.characters.characters.slice(0, 3), "Character", c => "/detail?type=character&id=" + c.id));
   });
-  window.GTA = { DB, READY, openSearch, score, esc, badge, searchLabel, previewText, na, serverSearch, submitContact, notifyByEmail, SB_ON, sb };
+  window.GTA = { DB, READY, openSearch, score, esc, vehicleUrl, badge, searchLabel, previewText, na, serverSearch, submitContact, notifyByEmail, SB_ON, sb };
 })();

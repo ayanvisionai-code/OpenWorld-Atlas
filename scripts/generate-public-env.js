@@ -20,7 +20,7 @@ console.log("Generated js/env.js from deployment variables.");
 if (process.env.VERCEL_ENV === "production") {
   const root = path.join(__dirname, "..");
   const loader = '<script defer src="/js/web-analytics.js"></script>';
-  for (const directory of [root, path.join(root, "blog")]) {
+  for (const directory of [root, path.join(root, "blog"), path.join(root, "garage")]) {
     for (const name of fs.readdirSync(directory)) {
       if (!name.endsWith(".html") || name === "admin.html") continue;
       const file = path.join(directory, name);
@@ -35,7 +35,7 @@ if (process.env.VERCEL_ENV === "production") {
 if (process.env.VERCEL_ENV === "production") {
   const root = path.join(__dirname, "..");
   const loader = '<script defer src="/js/web-analytics.js"></script>';
-  for (const directory of [root, path.join(root, "blog")]) {
+  for (const directory of [root, path.join(root, "blog"), path.join(root, "garage")]) {
     for (const name of fs.readdirSync(directory)) {
       if (!name.endsWith(".html") || name === "admin.html") continue;
       const file = path.join(directory, name);

@@ -1,0 +1,30 @@
+.garage{padding-block:2rem 5rem}
+.garage h1{font-size:clamp(2.2rem,5vw,4.5rem);line-height:1.03;letter-spacing:-.045em;margin:.35em 0;overflow-wrap:anywhere}
+.garage h2{font-size:clamp(1.35rem,3vw,2rem);margin:1.3em 0 .65em}
+.garage p,.garage dd{color:#ddd8ec}
+.garage small,.garage label{color:#ffc1db;font:650 .74rem/1.45 system-ui;text-transform:uppercase;letter-spacing:.09em}
+#garage-filters:not([hidden]){display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr auto;gap:12px;align-items:end;margin:2rem 0 1rem}
+#garage-filters :is(label,select,input){min-width:0;width:100%}
+#garage-filters :is(select,input){display:block;background:#1e1b33;color:white;border:1px solid #79658b;border-radius:10px;margin-top:6px;height:46px;padding:0 10px;font:400 1rem system-ui}
+.garage [hidden]{display:none!important}
+.motors,.specgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:1.25rem 0}
+.motor,.specgrid section,.garage .specgrid figure{overflow:hidden;background:linear-gradient(130deg,#3b294baa,#121125ed);border:1px solid #ffffff36;border-radius:19px;box-shadow:0 12px 30px #09061440;backdrop-filter:blur(12px)}
+.motor{transition:border-color .25s,box-shadow .25s;color:white;text-decoration:none}
+.motor:is(:hover,:focus-visible){border-color:#ff95c5;box-shadow:0 6px 25px #e85c9838;text-decoration:none}
+.motor img,.garage .specgrid img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.motor div,.specgrid section{padding:clamp(16px,2vw,26px)}
+.motor strong{display:block;font:600 1.35rem/1.25 'Space Grotesk',system-ui;margin:.35rem 0}
+.motor span,.garage figcaption{color:#cdc4de;font-size:.85rem}
+.specgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,42px)}
+.specgrid figure{margin:0;align-self:center}
+.garage figcaption{padding:.8rem 1.1rem}
+.specgrid section h2{margin-top:0}
+.garage dl{display:grid;grid-template-columns:auto 1fr;font-variant-numeric:tabular-nums}
+.garage :is(dd,dt){margin:0;padding:.68rem 0;border-top:1px solid #ffffff20}
+.garage dd{text-align:right;padding-left:10px;font-weight:600}
+.garage meter{accent-color:#7fe4d7;width:42%;vertical-align:middle}
+.vehicle-index summary{cursor:pointer;padding:1rem 0;color:#e7daff;border-top:1px solid #ffffff30}
+.vehicle-index details div{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));padding-bottom:1rem}
+.garage #sources ul{display:flex;gap:1rem;flex-wrap:wrap;padding:0;list-style:none}
+@media(max-width:920px){.motors,#garage-filters:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}.specgrid{grid-template-columns:1fr}}
+@media(max-width:570px){.motors{grid-template-columns:1fr}#garage-filters label:first-child{grid-column:1/-1}.garage dl{font-size:.9rem}.garage meter{display:none}}
